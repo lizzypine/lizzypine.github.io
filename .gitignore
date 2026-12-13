@@ -1,0 +1,27 @@
+# Original graduate-school materials and local design history.
+/*.zip
+/*.pdf
+/portfolio-content.md
+/design-iterations/
+/dist/alternates/
+
+# Inactive design assets and editable illustration originals.
+/dist/poster.css
+/dist/assets/paper-landscape-v2*
+/dist/assets/portfolio-*.svg
+/dist/assets/volcanic-landscape-v1.*
+/dist/assets/volcanic-crater-v2.png
+/dist/assets/*.prompt.txt
+/dist/assets/onboard-history/provenance.json
+
+# Local credentials, tools, and operating-system files.
+.env
+.env.*
+!.env.example
+.DS_Store
+.venv/
+node_modules/
+.codex/
+.agents/
+.aws/
+.openai/

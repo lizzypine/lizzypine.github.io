@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#273448">
+  <meta name="description" content="Lizzy Pine’s graduate portfolio at the University of Hawaiʻi at Mānoa. Applied AI projects, experiments, seminar writing, and reflections.">
+  <title>Lizzy Pine — Graduate Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg?v=park-lp" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="vintage.css">
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-canvas">
+  <div class="header-shell">
+  <header class="site-header wrap">
+    <a class="brand" href="#top" aria-label="Lizzy Pine, home"><span>Lizzy Pine<span class="brand-period">.</span></span></a>
+    <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#experiments">Experiments</a><a href="#seminars">Seminars</a><a href="#reflections">Reflections</a></nav>
+  </header>
+  </div>
+  <main id="main">
+    <section class="intro wrap" id="overview" aria-labelledby="intro-title">
+      <div class="hero-art" aria-hidden="true"><img src="assets/volcanic-crater-v2.jpg" alt="" width="1536" height="1024" fetchpriority="high"></div>
+      <div class="hero-copy">
+        <p class="eyebrow intro-eyebrow">Graduate portfolio</p>
+        <h1 id="intro-title">Lizzy Pine<span class="hero-period">.</span></h1>
+        <p class="hero-tagline">Software engineering at the intersection of AI, data, and real-world problems.</p>
+        <div class="hero-introduction">
+          <p>I'm a software engineer and graduate student in UH Mānoa's Information and Computer Sciences professional program, specializing in AI and data science.</p>
+          <p>This portfolio documents what I'm building, learning, and exploring along the way.</p>
+        </div>
+        <a class="button intro-button" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="projects-section wrap" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading selected-heading"><h2 class="eyebrow" id="projects-title">01 / Selected Work<span class="signature-period">.</span></h2><span class="section-note">ICS 603 · FALL 2026</span></div>
+      <article class="featured-project">
+        <div class="feature-copy">
+          <p class="eyebrow">Full-stack development / Applied AI</p>
+          <h3>Onboard HQ<span class="signature-period">.</span></h3>
+          <p class="project-tagline">Simplifying healthcare provider onboarding.</p>
+          <p>Built for a local community health center, Onboard HQ explores how software and AI can simplify the complex process of bringing new healthcare providers on board.</p>
+          <p>The application centralizes onboarding requirements, tracks provider progress, and enables AI-powered search of regulatory guidance.</p>
+          <p class="project-stack">Python / RAG / Vector Search / Cloud Run</p>
+          <div class="project-actions">
+            <button class="text-button project-button" data-open="onboarding">Explore the project <span aria-hidden="true">↗</span></button>
+            <a class="text-button project-button" href="https://onboard-hq-338091546888.us-west1.run.app/" target="_blank" rel="noopener" aria-label="Try Onboard HQ (opens in a new tab; demo login required)">Try the app <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="project-evolution" role="group" aria-label="Onboard HQ development: original prototype and later application">
+          <figure class="evolution-stage evolution-early">
+            <figcaption><span>Initial prototype · October 2026</span><small>Rendered from the original source</small></figcaption>
+            <a href="assets/onboard-history/prototype-2c0700e.png" target="_blank" rel="noopener" aria-label="Open the original October prototype screenshot, rendered from commit 2c0700e"><img src="assets/onboard-history/prototype-2c0700e.png" alt="Original Onboard HQ prototype with a provider selector and a simple onboarding checklist. Captured from the unmodified October 24 source." width="2560" height="2000" loading="lazy"></a>
+          </figure>
+          <figure class="evolution-stage evolution-current">
+            <a href="assets/onboard-history/core-application-desktop.png" target="_blank" rel="noopener" aria-label="Open the December application screenshot"><img src="assets/onboard-history/core-application-desktop.png" alt="December Onboard HQ development screenshot showing finished and remaining requirements, expected completion dates, deadlines, and monitoring statuses." width="952" height="556" loading="lazy"></a>
+            <figcaption><span>Core application · December 2026</span><small>Saved progress, deadlines &amp; monitoring · Fictional demo data</small></figcaption>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <section class="workshops-section wrap" id="experiments" aria-labelledby="workshops-title">
+      <div class="section-heading"><div><p class="eyebrow">02 / Experiments</p><h2 id="workshops-title">Test.<br> Learn. Repeat.</h2></div><p>Testing assumptions, following traces,<br> and learning from what actually happened.</p></div>
+      <div class="experiment-grid">
+        <article class="experiment-card route-card"><div class="experiment-art route-art" aria-hidden="true"><span class="poster-word route-poster-word">Route. Refine.</span><span class="route-poster-symbol"></span><div class="route-request">“Make this function raise an error…”</div><div class="route-branches"><span class="route-unsure">unsure <small>gap 0.018</small></span><span class="route-connector">+</span><span class="route-edit">edit <small>gap 0.034</small></span></div><p>One new example. A better route.</p></div><div class="experiment-copy"><p class="eyebrow">Local AI</p><h3>Routing an AI coding assistant</h3><p>A router decides whether a coding assistant should explain code or edit it. Adding a similar example helped it recognize one edit request it had previously labeled “unsure.”</p><button class="text-button" data-open="s10">Read the experiment</button></div></article>
+        <article class="experiment-card"><div class="experiment-art trace-art"><span class="poster-word trace-poster-word" aria-hidden="true">Look closer.</span><img src="assets/logfire-comparison.png" alt="Logfire evaluation comparison showing the thomas-analogy case changing from fail to pass" loading="lazy" width="1485" height="965"><span class="image-badge">Actual workshop evidence</span></div><div class="experiment-copy"><p class="eyebrow">Observability</p><h3>Tracing AI mistakes with Logfire</h3><p>When an AI answer is wrong, the answer alone doesn’t explain why. Logfire shows the assistant’s tool calls and model responses, helping trace mistakes and compare results.</p><button class="text-button" data-open="s11">Explore the evidence</button></div></article>
+        <article class="experiment-card"><div class="experiment-art role-art"><span class="poster-word" aria-hidden="true">Who can see?</span><img src="assets/role-based-chat.png" alt="Workshop chat interface showing a simulated front-desk identity and an office visitor lookup" loading="lazy" width="1222" height="955"><span class="image-badge">Actual workshop evidence</span></div><div class="experiment-copy"><p class="eyebrow">Chat agents</p><h3>Controlling what a chat agent can access</h3><p>Different office roles need access to different records. This workshop explored role-based data access for a chat assistant, using simulated identities and visible tool calls.</p><button class="text-button" data-open="s05">Explore the workshop</button></div></article>
+      </div>
+      <div class="workshop-footnote"><p>Also explored: response consistency and variety with temperature settings.</p><button class="text-button" data-open="s02">Read the reflection</button></div>
+    </section>
+
+    <section class="seminar-section wrap" id="seminars" aria-labelledby="seminar-title">
+      <div class="section-heading"><div><p class="eyebrow">03 / Seminars</p><h2 id="seminar-title">Think in<br> loops.</h2></div></div>
+      <article class="scribe-feature"><div class="scribe-copy"><p class="eyebrow">Featured scribe</p><h3>Applied AI: Loop<br> Engineering and Beyond</h3><p class="speaker">Meilin Zhan · Senior Data Scientist, Airbnb</p><p>What makes an AI system useful beyond a single answer? My seminar write-up explores the harness, feedback, and human control around the model.</p><a class="button light" href="assets/loop-engineering-scribe.pdf" target="_blank" rel="noopener">Read the full scribe <span class="file-type">PDF · 6 pages</span></a></div><div class="loop-panel"><div class="loop-diagram" aria-label="A feedback loop of act, evaluate, and improve"><span>Act</span><span>Evaluate</span><span>Improve</span><div class="loop-line" aria-hidden="true"></div></div><blockquote>“The important question is not merely whether an answer is correct, but how the system responds when it is not.”</blockquote><p>From my seminar scribe</p></div></article>
+    </section>
+
+    <section class="reflections-section wrap" id="reflections" aria-labelledby="reflections-title">
+      <div class="section-heading"><div><p class="eyebrow">04 / Reflections</p><h2 id="reflections-title">Beyond<br> the code.</h2></div><p>My takeaways from conversations<br> across industry, research, and practice.</p></div>
+      <div class="filter-bar" role="group" aria-label="Filter reflections"><button class="filter active" data-filter="all" aria-pressed="true">All reflections</button><button class="filter" data-filter="systems" aria-pressed="false">Systems &amp; evaluation</button><button class="filter" data-filter="people" aria-pressed="false">People &amp; practice</button><span class="reflection-count" aria-live="polite">7 reflections</span></div>
+      <div class="reflection-grid" id="reflection-grid"></div>
+      <noscript><p>Enable JavaScript to browse the reflections, or read the <a href="notes/s08.md">evaluation reflection</a> and <a href="notes/s12.md">AI and work reflection</a> directly.</p></noscript>
+    </section>
+
+  </main>
+  <footer class="site-footer wrap"><a class="brand" href="#top"><span>Lizzy Pine<span class="brand-period">.</span></span></a><p>Graduate portfolio</p></footer>
+  </div>
+  <dialog id="reader" aria-labelledby="reader-title"><div class="reader-toolbar"><span>Lizzy Pine · Graduate portfolio</span><button class="close-button" aria-label="Close reading panel">Close <span aria-hidden="true">×</span></button></div><article id="reader-content"></article></dialog>
+</body>
+</html>

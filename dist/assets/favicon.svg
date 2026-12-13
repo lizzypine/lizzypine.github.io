@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="LP">
+  <title>LP</title>
+  <rect width="64" height="64" fill="#273448"/>
+  <path fill="#efb654" fill-rule="evenodd" d="M8 16h8v25h12v7H8V16Zm24 0h10c8 0 14 4 14 12s-6 12-14 12h-2v8h-8V16Zm8 7v10h2c4 0 6-1 6-5s-2-5-6-5h-2Z"/>
+</svg>
