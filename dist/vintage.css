@@ -163,6 +163,11 @@ h2 { font-size: clamp(44px, 4.5vw, 64px); line-height: .98; }
 .site-footer { border-top: 0; margin-top: 80px; padding-block: 34px; }
 .site-footer .brand { font-size: 2rem; }
 .site-footer p { font-size: 1rem; }
+.footer-details { display: flex; align-items: center; flex-wrap: wrap; gap: 16px 24px; }
+.social-links { display: flex; align-items: center; gap: 16px; }
+.social-links a { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; color: var(--ink); }
+.social-links a:hover { color: var(--accent); }
+.social-links svg { display: block; }
 dialog { border: 1px solid var(--ink); }
 #reader-title { font-family: Georgia, serif; font-weight: 500; text-transform: none; letter-spacing: -.025em; }
 .reader-toolbar { background: var(--ink); color: var(--paper); }
