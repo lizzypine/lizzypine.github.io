@@ -16,7 +16,7 @@ Open http://127.0.0.1:4173. Stop the server with Ctrl+C. Refresh the page after 
 
 The `.github/workflows/deploy-pages.yml` workflow publishes `dist/` to https://lizzypine.github.io/ when website changes are pushed to `main`. It can also be run manually from GitHub Actions. GitHub Pages uses the GitHub Actions publishing source.
 
-Only the active website and deployment configuration are tracked. The original graduate-school ZIP/PDF files, source notes, design iterations, unused artwork, and local tool state are ignored. The published website includes the selected workshop evidence, seminar PDF, and downloadable notes referenced by its pages. Demo login credentials are not stored in the site.
+Only the active website and deployment configuration are tracked. The original graduate-school ZIP/PDF files, source notes, design iterations, unused artwork, and local tool state are ignored. The published website includes the selected workshop evidence, seminar PDF, and downloadable notes referenced by its pages. At the owner's request, the shared Onboard HQ demo login is displayed beneath “Try the app.”
 
 ## Files
 

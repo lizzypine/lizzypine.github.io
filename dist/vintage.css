@@ -61,8 +61,15 @@ h2 { font-size: clamp(44px, 4.5vw, 64px); line-height: .98; }
 .feature-copy > p:not(.eyebrow):not(.project-tagline):not(.project-stack) { margin-top: 16px; max-width: 480px; line-height: 1.65; }
 .feature-copy > p.project-stack { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 1rem; line-height: 1.6; color: var(--muted); max-width: 480px; }
 .project-button { margin-top: 26px; display: inline-flex; align-items: center; gap: 20px; }
-.project-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; margin-top: 26px; }
+.project-actions { display: flex; flex-wrap: wrap; align-items: start; gap: 20px 28px; margin-top: 26px; }
 .project-actions .project-button { margin-top: 0; text-decoration: none; }
+.live-demo { display: flex; flex-direction: column; align-items: start; gap: 14px; min-width: 0; max-width: 100%; }
+.demo-access { width: 100%; border-top: 1px solid var(--line); padding-top: 11px; }
+.feature-copy .demo-access-label { margin: 0 0 8px; font-size: .75rem; font-weight: 650; line-height: 1.5; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.demo-access dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 5px 14px; margin: 0; font-size: .875rem; line-height: 1.6; }
+.demo-access dt { color: var(--muted); }
+.demo-access dd { margin: 0; min-width: 0; }
+.demo-access code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .875rem; font-weight: 500; color: var(--ink); overflow-wrap: anywhere; user-select: all; }
 .project-evolution { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: 150px auto; align-items: start; min-width: 0; }
 .evolution-stage { min-width: 0; margin: 0; }
 .evolution-stage a { display: block; }
