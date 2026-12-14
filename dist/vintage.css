@@ -72,7 +72,9 @@ h2 { font-size: clamp(44px, 4.5vw, 64px); line-height: .98; }
 .demo-access code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .875rem; font-weight: 500; color: var(--ink); overflow-wrap: anywhere; user-select: all; }
 .demo-password { display: flex; align-items: center; flex-wrap: wrap; gap: 7px 12px; }
 .demo-password code { min-width: 0; }
-.copy-password { display: inline-flex; align-items: center; gap: 5px; padding: 4px 7px; border: 1px solid var(--line); background: transparent; color: var(--ink); font: inherit; font-size: .75rem; font-weight: 600; line-height: 1.4; cursor: pointer; }
+.copy-password { display: inline-flex; flex: 0 0 5.5rem; width: 5.5rem; height: 1.875rem; align-items: center; justify-content: center; gap: 5px; padding: 4px 7px; border: 1px solid var(--line); background: transparent; color: var(--ink); font: inherit; font-size: .75rem; font-weight: 600; line-height: 1.4; white-space: nowrap; cursor: pointer; }
+.copy-password svg { flex: none; }
+.copy-password span { flex: 0 0 3.5em; text-align: left; }
 .copy-password:hover { border-color: var(--accent); color: var(--accent); }
 .copy-password:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .copy-password:disabled { cursor: wait; }
