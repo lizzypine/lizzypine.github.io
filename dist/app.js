@@ -3,7 +3,6 @@ const copyPassword = document.querySelector('.copy-password');
 if (copyPassword) {
   const password = document.getElementById('demo-password');
   const status = document.getElementById('demo-copy-status');
-  const label = copyPassword.querySelector('span');
   let resetCopy;
   copyPassword.addEventListener('click', async () => {
     clearTimeout(resetCopy);
@@ -12,7 +11,6 @@ if (copyPassword) {
     delete status.dataset.error;
     try {
       await navigator.clipboard.writeText(password.textContent.trim());
-      label.textContent = 'Copied';
       copyPassword.dataset.copied = 'true';
       status.textContent = 'Demo password copied to clipboard.';
     } catch {
@@ -21,14 +19,12 @@ if (copyPassword) {
       const selection = window.getSelection();
       selection.removeAllRanges();
       selection.addRange(range);
-      label.textContent = 'Copy';
       delete copyPassword.dataset.copied;
       status.dataset.error = 'true';
       status.textContent = 'Could not copy automatically. The password is selected; press Command+C on Mac or Ctrl+C to copy.';
     } finally {
       copyPassword.disabled = false;
       resetCopy = setTimeout(() => {
-        label.textContent = 'Copy';
         delete copyPassword.dataset.copied;
       }, 3000);
     }
