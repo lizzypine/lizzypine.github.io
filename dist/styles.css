@@ -176,6 +176,7 @@ dialog::backdrop { background: #11111199; }
 .reader-body pre { white-space: pre-wrap; overflow-wrap: anywhere; font-family: ui-monospace, monospace; font-size: .875rem; line-height: 1.7; padding: 18px; background: var(--soft); border: 1px solid var(--line); margin-bottom: 20px; }
 .reader-body code { font-family: ui-monospace, monospace; font-size: .85em; background: var(--soft); padding: 2px 3px; }
 .reader-body figure { margin: 28px 0; }
+.reader-body figure picture { display: block; }
 .reader-body figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
 .reader-body figcaption { font-size: .75rem; line-height: 1.6; color: var(--muted); margin-top: 10px; }
 .reader-body figcaption a { margin-left: 8px; }

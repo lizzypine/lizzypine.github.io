@@ -87,6 +87,7 @@ h2 { font-size: clamp(44px, 4.5vw, 64px); line-height: .98; }
 .project-evolution { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: 150px auto; align-items: start; min-width: 0; }
 .evolution-stage { min-width: 0; margin: 0; }
 .evolution-stage a { display: block; }
+.evolution-stage picture { display: block; }
 .evolution-stage img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
 .evolution-stage figcaption { font-size: .875rem; line-height: 1.5; color: var(--ink); }
 .evolution-stage figcaption span, .evolution-stage figcaption small { display: block; }
@@ -118,6 +119,7 @@ h2 { font-size: clamp(44px, 4.5vw, 64px); line-height: .98; }
 .reflections-section .section-heading > p { grid-column: 2; max-width: 640px; margin: 0; }
 .experiment-grid { gap: 24px; }
 .experiment-art { height: 210px; border: 1px solid var(--ink); display: flex; flex-direction: column; padding: 14px; }
+.experiment-art picture { display: block; }
 .poster-word { display: block; font-family: var(--display); text-transform: uppercase; font-weight: 850; font-size: clamp(28px, 2.4vw, 34px); letter-spacing: .01em; line-height: 1; margin-bottom: auto; }
 .route-art { background: var(--orange); color: var(--ink); }
 .route-poster-symbol { display: none; }
